@@ -1,3 +1,3 @@
-# Welcome to the Vero's Repository!
+# Welcome to Vero's Repository!
 ## Sub-title
 Samples of thecourse
