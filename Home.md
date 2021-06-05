@@ -14,5 +14,5 @@ https://github.com/vberacoechea/VerosRepository/blob/main/TechWr.png   =
 
 ![Technical Writing Icons](https://github.com/vberacoechea/VerosRepository/blob/main/TechWr.png)
 
-
+[vberacoechea2@gmail.com](mailto:vberacoechea@gmail.com)
 
