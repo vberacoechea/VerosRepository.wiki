@@ -35,6 +35,6 @@ https://github.com/vberacoechea/VerosRepository/blob/main/TechWr.png   =
 
 <div align="left">  
 <a href="https://youtu.be/hkas1m6m9AQ">  
-<img src="https://img.youtube.com/vi/hkas1m6m9AQ/0.jpg"style="width:50%;"> 
+<img src="https://img.youtube.com/vi/hkas1m6m9AQ/0.jpg"style="width:100%;"> 
 </a>
 </div>
